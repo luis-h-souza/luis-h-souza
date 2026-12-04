@@ -5,8 +5,8 @@
 
 <p align="left">
 </br></br></br>
-  Apaixonado por tecnologia desde a infância, quando tive meu primeiro contato com computadores. Atuei na área de manutenção por vários anos, mas decidi seguir meu coração e concluir minha transição para o <b>desenvolvimento web.</b>
-  Finalizei um curso técnico em <b>Desenvolvimento Web</b> com foco em <b>Frontend, Backend e Mobile</b> e sigo me aprofundando nos estudos em busca da minha primeira oportunidade como desenvolvedor.
+  Apaixonado por tecnologia desde pequeno, quando tive meu primeiro contato com computadores. Já atuei na área de manutenção por alguns anos, mas decidi seguir meu coração e concluir minha transição para o <b>desenvolvimento.</b>
+  Finalizei um curso técnico em <b>Desenvolvimento Web</b> e estou cursando <b>Análise e Desenvolvimento de Sistemas</b> e sigo me aprofundando nos estudos em busca da minha primeira oportunidade.
 </p>
 </br></br>
 
@@ -17,7 +17,7 @@
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react)](https://skillicons.dev)
 
 ### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/2699.svg" width="24"/> Backend
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,php,laravel)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,php,laravel,python)](https://skillicons.dev)
 
 ### <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f5c4.svg" width="24"/> Banco de Dados / ORM
 [![My Skills](https://skillicons.dev/icons?i=mysql,postgresql,prisma)](https://skillicons.dev)
@@ -34,7 +34,7 @@
 </hr>
 
 - <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f50d.svg" width="20"/>  Curioso por natureza, sempre buscando aprender coisas novas
-- <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f4da.svg" width="20"/>  Focado em desenvolvimento <b>Fullstack</b>
+- <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f4da.svg" width="20"/>  Focado em desenvolvimento
 - <img src="https://raw.githubusercontent.com/twitter/twemoji/master/assets/svg/1f3af.svg" width="20"/>  <strong>Objetivo:</strong> conquistar minha primeira vaga como desenvolvedor e realizar minha transição de carreira.
 
 </br>
